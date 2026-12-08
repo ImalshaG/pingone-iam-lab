@@ -1,0 +1,17 @@
+server:
+  port: ${PORT:8080}
+
+iam:
+  pingone:
+    enabled: ${PINGONE_ENABLED:false}
+    issuer-uri: ${PINGONE_ISSUER_URI:}
+    client-id: ${PINGONE_CLIENT_ID:}
+    client-secret: ${PINGONE_CLIENT_SECRET:}
+    admin-claim: ${PINGONE_ADMIN_CLAIM:groups}
+    admin-value: ${PINGONE_ADMIN_VALUE:admin}
+    step-up-acr: ${PINGONE_STEP_UP_ACR:}
+    request-refresh-token: ${PINGONE_REQUEST_REFRESH_TOKEN:false}
+
+logging:
+  level:
+    org.springframework.security: INFO
